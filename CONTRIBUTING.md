@@ -103,3 +103,5 @@ No published number changes: all published intervals used n = 297.
 
 In a pull request, state what you measured, not only what you changed. If it affects a
 published number, say which and by how much.
+
+As versões SemVer são criadas sozinhas a cada push em `main`; veja a seção "Versões" do README para forçar minor ou major.
